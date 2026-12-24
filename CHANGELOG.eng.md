@@ -1,5 +1,13 @@
 # Lets Play Changelog
 
+## 0.1.1 (2026-12-24)
+
+- **Interface:** responsive resizable Windows panels, full and bottom players, consistent Liquid Glass styling, and saved window geometry.
+- **Library and search:** unified artist and album tabs and cards, typo-tolerant and transliterated search, smoother scrolling and filtering without layout jumps.
+- **My Wave:** shared app background, unified fullscreen player, mood switching and queue.
+- **Android:** swipe down to minimize, swipe between covers, hide-on-scroll navigation, improved keyboard search, refreshed app icon and a fix for the blank startup screen.
+- **Playback and devices:** two-way audio output selection on paired Windows and Android devices, consistent controls, improved performance and stability.
+
 ## 0.1.0 (2026-12-24)
 
 - **Player and design:** responsive full-screen and mini-player, Liquid Glass styling, themes, playback settings, media keys and audio output selection.
