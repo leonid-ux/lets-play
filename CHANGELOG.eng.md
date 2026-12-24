@@ -1,5 +1,10 @@
 # Lets Play Changelog
 
+## 0.1.2 (2026-12-24)
+
+- Fixed standalone Windows and Android playback after disconnecting: stale remote mode no longer blocks the local library; pairing and files are preserved.
+- Android falls back to the system audio output if the selected route is unavailable, without interrupting track startup.
+
 ## 0.1.1 (2026-12-24)
 
 - **Interface:** responsive resizable Windows panels, full and bottom players, consistent Liquid Glass styling, and saved window geometry.
