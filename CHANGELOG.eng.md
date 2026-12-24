@@ -1,5 +1,13 @@
 # Lets Play Changelog
 
+## 0.1.3 (2026-12-24)
+
+- **Updates:** signed Android web interface OTA updates without installing another APK, integrity checks and automatic rollback; separate APK and interface versions.
+- **Interface:** update banners with progress on Windows and Android, smooth scrolling header on Android, new launcher icons and a compact brand mark.
+- **Performance:** faster library indexing, filtering and metadata synchronization; reduced idle/background work, optimized favorites and My Wave analysis.
+- **Windows reliability:** local state and preference backups, automatic renderer recovery, reconnection and audio output checks after resume.
+- **Playback:** deleting the current track advances to the next queued track; deleting other tracks does not interrupt playback.
+
 ## 0.1.2 (2026-12-24)
 
 - Fixed standalone Windows and Android playback after disconnecting: stale remote mode no longer blocks the local library; pairing and files are preserved.
