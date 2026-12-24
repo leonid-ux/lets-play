@@ -1,5 +1,14 @@
 # Lets Play Changelog
 
+## 0.1.4 (2026-12-25)
+
+- **My Wave:** mood collections with cover collages, independent track ratings, saving as playlists, refreshing all waves with progress, and exiting the active wave using its badge.
+- **Windows:** track-change mini-player overlay with smooth animation, pinning, dragging, seeking and shared controls; open it manually from docked and fullscreen players.
+- **Interface:** aligned headers and device badges, adaptive sidebar, favorite and playlist sorting, equal transport button spacing, improved scrolling and fullscreen player.
+- **Memory and performance:** virtualized large track lists, sized artwork thumbnails, deduplicated and bounded disk cache, inactive list and overlay cleanup, fewer unnecessary blur and animation computations.
+- **Synchronization and reliability:** update only changed data, preserve the queue and current track, and fix initial layout after reload.
+- **Android:** signed web OTA update from 0.1.3 to 0.1.4 without reinstalling the APK. The 0.1.4 APK is available for fresh installs.
+
 ## 0.1.3 (2026-12-24)
 
 - **Updates:** signed Android web interface OTA updates without installing another APK, integrity checks and automatic rollback; separate APK and interface versions.
