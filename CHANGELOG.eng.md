@@ -1,5 +1,13 @@
 # Lets Play Changelog
 
+## 0.1.5 (2026-12-25)
+
+- Reorganized settings with a shared header, three sections, interactive rows with subtle hover and a shared glass theme menu, library statistics and cache, adaptive sync states, device menu and expandable changelog.
+- Unified update checking automatically chooses signed OTA or the required APK; app and interface versions remain separately visible.
+- Android: 2×2 widget with cover art, title and artist, progress and playback controls; content adapts to available height.
+- Windows: signed interface OTA updates without a new installer, compatibility validation, activation on restart and rollback after failed startup.
+- Fixed clipped keyboard focus rings on settings tabs; in-app release notes show only the current version.
+
 ## 0.1.4 (2026-12-25)
 
 - **My Wave:** mood collections with cover collages, independent track ratings, saving as playlists, refreshing all waves with progress, and exiting the active wave using its badge.
