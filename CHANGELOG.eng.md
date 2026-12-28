@@ -1,5 +1,13 @@
 # Lets Play Changelog
 
+## 0.2.1 (2026-12-28)
+
+- **Playback handoff:** fix mismatched track and play/pause state, stale commands during device switching and short connection interruptions. The open audio-output list updates automatically.
+- **Collections:** badges for favorites, playlists, artists and albums; dismiss to return the queue to the whole library without restarting the current track.
+- **Sorting:** reverse sorting by pressing the active chip again in favorites and playlists; red playlist creation buttons in every theme.
+- **Windows:** configurable keyboard shortcuts and gamepad buttons in the active window for play/pause, stop, track switching and ten-second seeking. Optional audio ducking after 1.5 seconds of other sound.
+- **Interface:** more space between titles and tabs on Windows and Android, subtler artwork parallax and rotation.
+
 ## 0.2.0 (2026-12-28)
 
 - **Sync:** up to five devices, Windows ↔ Android and Android ↔ Android music transfers, QR pairing, transfer confirmation and nearby single-track sharing. Improved speed, progress and connection recovery.

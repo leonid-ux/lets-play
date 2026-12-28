@@ -39,8 +39,8 @@
 - Playback handoff, audio-output selection, Windows media keys and Android notification controls.
 - Equalizer with presets, local track metadata editing and improved library recovery.
 - Experimental Android Auto support for browsing and playing local music; head-unit compatibility is still being tested.
-- Windows tray playback controls and floating mini-player.
-- My Wave: approximate local audio characteristics and listening history, with mood presets.
+- Windows tray playback controls and floating mini-player. Configurable global keyboard combinations, active-window gamepad controls and optional audio ducking.
+- My Wave: approximate local audio characteristics and listening history, with mood presets. Collection badges and reversible playlist/favorites sorting.
 - Three Android home-screen widget sizes and background playback.
 - Light, dark and system themes; responsive layouts.
 - Explicit local or paired-device deletion, with confirmation and exact-file checks.
