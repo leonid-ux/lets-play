@@ -1,5 +1,16 @@
 # Lets Play Changelog
 
+## 0.2.0 (2026-12-28)
+
+- **Sync:** up to five devices, Windows ↔ Android and Android ↔ Android music transfers, QR pairing, transfer confirmation and nearby single-track sharing. Improved speed, progress and connection recovery.
+- **Library:** edit track titles, artists and albums locally without changing original files; reliable library and favorites recovery.
+- **Playback:** equalizer with presets and graph, volume normalization on Windows, persistent shuffle and playback position, improved audio-output switching.
+- **Android Auto (experimental):** browse the library, favorites, playlists and My Wave, control playback and optionally export diagnostics. Head-unit compatibility is still being tested.
+- **Windows:** configurable close-to-tray behavior, compact tray menu player and updated floating mini-player.
+- **Android:** adaptive 4×2, 4×1 and 2×2 widgets, notification controls, smooth bottom navigation and correct return from the full-screen player.
+- **Interface and settings:** unified Windows and Android design, Russian and English languages, reorganized settings, simplified effects mode and unified update checks.
+- **Stability and performance:** load artwork as you scroll, optimize large libraries, background work and memory; fix search, dialogs and connection-state issues.
+
 ## 0.1.5 (2026-12-25)
 
 - Reorganized settings with a shared header, three sections, interactive rows with subtle hover and a shared glass theme menu, library statistics and cache, adaptive sync states, device menu and expandable changelog.

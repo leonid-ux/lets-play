@@ -35,8 +35,11 @@
 ## Features
 
 - Offline playback on either device independently, with local folders, favorites, albums and playlists.
-- Optional QR pairing on a local network, authenticated AES-GCM transfers, SHA-256 file verification and two-way copying.
-- Playback handoff, Windows media keys and Android notification controls, with a choice of available audio outputs.
+- QR pairing of up to five devices on a local network, Windows/Android and phone-to-phone transfer, nearby single-track sharing, explicit confirmation and SHA-256 file verification.
+- Playback handoff, audio-output selection, Windows media keys and Android notification controls.
+- Equalizer with presets, local track metadata editing and improved library recovery.
+- Experimental Android Auto support for browsing and playing local music; head-unit compatibility is still being tested.
+- Windows tray playback controls and floating mini-player.
 - My Wave: approximate local audio characteristics and listening history, with mood presets.
 - Three Android home-screen widget sizes and background playback.
 - Light, dark and system themes; responsive layouts.
@@ -45,12 +48,12 @@
 
 ## Platforms
 
-Windows (x64) and Android 7.0+ (API 24). The current interface is Russian.
+Windows (x64) and Android 7.0+ (API 24). Available in Russian and English.
 
 [![Electron](https://img.shields.io/badge/Electron-35-47848F?style=flat-square&logo=electron&logoColor=white)](https://www.electronjs.org/)
 [![Capacitor](https://img.shields.io/badge/Capacitor-8-119EFF?style=flat-square&logo=capacitor&logoColor=white)](https://capacitorjs.com/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)](https://developer.mozilla.org/docs/Web/JavaScript)
 
 
-The initial version is an early release. Download the installers from GitHub Releases. Source code is not published.
+Download the installers from GitHub Releases. Source code is not published.
 
