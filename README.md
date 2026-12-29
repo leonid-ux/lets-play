@@ -36,7 +36,9 @@
 
 - Offline playback on either device independently, with local folders, favorites, albums and playlists.
 - QR pairing of up to five devices on a local network, Windows/Android and phone-to-phone transfer, nearby single-track sharing, explicit confirmation and SHA-256 file verification.
-- Playback handoff, audio-output selection, Windows media keys and Android notification controls.
+- Playback handoff keeps the current track, queue, position and playlist context; optional background availability on Android for a paired PC.
+- Windows drag-and-drop import of individual audio files or folders into the library or a playlist, preserving originals and preventing duplicate copies.
+- Audio-output selection, Windows media keys and Android notification controls.
 - Equalizer with presets, local track metadata editing and improved library recovery.
 - Experimental Android Auto support for browsing and playing local music; head-unit compatibility is still being tested.
 - Windows tray playback controls and floating mini-player. Configurable global keyboard combinations, active-window gamepad controls and optional audio ducking.

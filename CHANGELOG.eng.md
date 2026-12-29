@@ -1,5 +1,14 @@
 # Lets Play Changelog
 
+## 0.2.2 (2026-12-29)
+
+- **Windows — music import:** two drag-and-drop zones for files and folders, to the library or a playlist. Folder structure and originals are preserved; unsupported files and duplicates are skipped.
+- **Cross-device playback:** hand off the current track, queue, playback position, shuffle, repeat and playlist context between Windows and Android.
+- **Android — background availability:** optional connection to a paired PC, automatic local-network reconnect and controls through a system notification.
+- **Android Auto (experimental):** improved system audio routing and playback context restoration; removed diagnostic logging.
+- **Windows — floating player:** stable controls, dragging and pinning across track changes; position persists across restarts.
+- **Music sharing:** fixed the Share dialog reopening after cancellation and stale device-discovery responses.
+
 ## 0.2.1 (2026-12-28)
 
 - **Playback handoff:** fix mismatched track and play/pause state, stale commands during device switching and short connection interruptions. The open audio-output list updates automatically.
