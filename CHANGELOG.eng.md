@@ -1,5 +1,12 @@
 # Lets Play Changelog
 
+## 0.2.3 (2026-12-29)
+
+- **Windows:** the installer gracefully closes only Lets Play from the selected installation path, including tray instances, and saves playback state before updating. Fixed misleading close-app messages and copy retries.
+- **Windows — opening files:** added Open with support, temporary playback without copying, and correct selection of imported copies. Drag-and-drop indexes selected files instead of rescanning the entire library.
+- **Android and library:** fixed large playback queues, recovery of large embedded artwork, and incomplete-scan catalog protection. Separate artwork previews and bounded cache.
+- **Performance:** persist queue and position separately, and limit memory use during My Wave analysis.
+
 ## 0.2.2 (2026-12-29)
 
 - **Windows — music import:** two drag-and-drop zones for files and folders, to the library or a playlist. Folder structure and originals are preserved; unsupported files and duplicates are skipped.
