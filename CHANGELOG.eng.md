@@ -1,5 +1,11 @@
 # Lets Play Changelog
 
+## 0.2.4 (2026-12-29)
+
+- **Windows:** fixed upgrades from previous versions with long file paths. The installer stages the complete new application before safely replacing the old one and retaining a backup.
+- **Windows:** removed unnecessary Android files from the installer, reducing its size and preventing legacy-uninstaller path failures.
+- **Interface:** fixed update notification action and dismiss buttons.
+
 ## 0.2.3 (2026-12-29)
 
 - **Windows:** the installer gracefully closes only Lets Play from the selected installation path, including tray instances, and saves playback state before updating. Fixed misleading close-app messages and copy retries.
