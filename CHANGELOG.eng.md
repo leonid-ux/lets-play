@@ -1,5 +1,17 @@
 # Lets Play Changelog
 
+## 0.2.5 (2026-12-30)
+
+- **Music island (Windows):** a compact two-theme player with volume controls, pinning and drag-to-detach, plus quick access to favorites, playlists and My Wave with cover art.
+- **Background automatic downloads (Android):** new tracks from a trusted PC download over unmetered Wi-Fi after approval on both devices. Locally removed files are not downloaded again; automatic downloads never delete PC files.
+- **Automatic download controls:** each device has its own menu control and a badge shown only when enabled. Android confirms changes to its single PC source without changing the selected device for manual sync.
+- **Wi-Fi and VPN:** library downloads can use a VPN running over unmetered Wi-Fi if it allows local access to the paired PC; cellular transfers remain excluded.
+- **Synchronization:** improved integrity checks, transfer reliability and interruption recovery; protected folder selection, concurrent imports, favorites and playlists.
+- **Playback:** restore track, position and queue without autoplay; improve rapid switching from the Android notification shade and playback handoff between devices.
+- **New features:** sleep timer, Play Next, recent history of 100 tracks, multi-select and Windows crossfade (2–12 seconds).
+- **Interface:** cleaner light theme, remembered theme and section, improved selection highlights, animations and dropdowns; waveform progress restored in fullscreen and side players.
+- **Windows:** volume remains accessible when the side player is hidden; taskbar thumbnail controls are more reliable.
+
 ## 0.2.4 (2026-12-29)
 
 - **Windows:** fixed upgrades from previous versions with long file paths. The installer stages the complete new application before safely replacing the old one and retaining a backup.
